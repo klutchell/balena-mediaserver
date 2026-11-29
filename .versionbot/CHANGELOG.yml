@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/radarr:7.0.3 Docker digest to 77dff08
+      hash: 9b680a355a357d7608e7712df140fb14096ccacd
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.183
+  title: ""
+  date: 2026-11-29T23:28:43.635Z
+- commits:
     - subject: Update pre-commit hook renovatebot/pre-commit-hooks to v44.263.5
       hash: d191e0cc1f0c02a0dd35ade7beae067ea653675d
       body: ""
