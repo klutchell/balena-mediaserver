@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/nzbhydra2 Docker tag to v9.4.0
+      hash: d9936f5212f631306a966ef0aae7c2674336e47a
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.187
+  title: ""
+  date: 2026-12-01T06:51:46.443Z
+- commits:
     - subject: Update lscr.io/linuxserver/duplicati:2.4.1 Docker digest to 2f77ced
       hash: 10c6f4bc4c1ca1636f35c2e8b9f5c284dd25bb94
       body: ""
