@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/duplicati:2.4.1 Docker digest to 2f77ced
+      hash: 10c6f4bc4c1ca1636f35c2e8b9f5c284dd25bb94
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.186
+  title: ""
+  date: 2026-12-01T05:37:40.512Z
+- commits:
     - subject: Update lscr.io/linuxserver/plex:1.43.5 Docker digest to e9a7eb6
       hash: e9abd6cbb1bd42dc18102d8becf799466c3aa72d
       body: ""
