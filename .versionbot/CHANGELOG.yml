@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone action to v23.4.46
+      hash: 96f495f27f1eb0c7ae7f086f456b44ce7fbded28
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.189
+  title: ""
+  date: 2026-12-02T23:33:06.972Z
+- commits:
     - subject: Update lscr.io/linuxserver/plex Docker tag to v1.43.6
       hash: 6d4c6777aa1a5c96cacae844deacfa150995142a
       body: ""
