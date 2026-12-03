@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/prowlarr:3.1.0 Docker digest to 5411875
+      hash: eaac97e239469f75fc3b2bd8f20ae8d76f2cb270
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.190
+  title: ""
+  date: 2026-12-03T03:41:31.698Z
+- commits:
     - subject: Update product-os/flowzone action to v23.4.46
       hash: 96f495f27f1eb0c7ae7f086f456b44ce7fbded28
       body: ""
