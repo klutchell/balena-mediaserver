@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/sabnzbd:5.1.3 Docker digest to a3f7aef
+      hash: 2ae293c461fac7385440171a014197ff9d671df8
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.195
+  title: ""
+  date: 2026-12-04T01:47:08.895Z
+- commits:
     - subject: Update lscr.io/linuxserver/nzbhydra2:9.4.0 Docker digest to 9c825a8
       hash: 973aba3d1073ee3f284a8474301f4ecd0e9b57b4
       body: ""
