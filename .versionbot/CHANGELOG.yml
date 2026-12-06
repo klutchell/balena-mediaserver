@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/radarr:7.0.3 Docker digest to aadd795
+      hash: cc3652e363cd442bbdafb299d849a9fef6277625
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.207
+  title: ""
+  date: 2026-12-06T23:27:19.356Z
+- commits:
     - subject: Update pre-commit hook renovatebot/pre-commit-hooks to v45
       hash: 5cb7907d5050b7c6768a5cd1c7eca96e2b4888f1
       body: ""
