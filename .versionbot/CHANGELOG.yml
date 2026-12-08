@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/syncthing Docker tag to v2.2.0
+      hash: 22f15b9593791e7e9dca68957421ccb951d52209
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.220
+  title: ""
+  date: 2026-12-08T12:36:13.813Z
+- commits:
     - subject: Update lscr.io/linuxserver/tautulli Docker tag to v2.19.2
       hash: e547633d9770e45d0e0836396f980b26f22ed494
       body: ""
