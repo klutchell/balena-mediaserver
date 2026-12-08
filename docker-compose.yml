@@ -277,7 +277,7 @@ services:
   # https://docs.linuxserver.io/images/docker-syncthing
   syncthing:
     <<: *s6-service
-    image: lscr.io/linuxserver/syncthing:2.1.7@sha256:2ff3a7c7556e6a0c2944480f22f3de56b45d9896e6e52039f92f34c2970a85d1
+    image: lscr.io/linuxserver/syncthing:2.2.0@sha256:5909827c8830dea5fd0b6c7fbed9139861bc9618516e12d7c8270a2c597fdb86
     volumes:
       - syncthing:/config
       # any volumes that might be worth syncronizing between machines
