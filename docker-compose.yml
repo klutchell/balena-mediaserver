@@ -153,7 +153,7 @@ services:
   # https://docs.linuxserver.io/images/docker-plex
   plex:
     <<: *s6-service
-    image: lscr.io/linuxserver/plex:1.43.6@sha256:1e9b3d440cae2c514a0d59d75171d49596f2da40acb013a1dd364155b8060574
+    image: lscr.io/linuxserver/plex:1.43.6@sha256:45555824a9d1559dea24d68a41fa2feed4dfccd584a87314530add33585451ea
     devices:
       - /dev/dri:/dev/dri
     volumes:
