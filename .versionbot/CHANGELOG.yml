@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/tautulli Docker tag to v2.19.2
+      hash: e547633d9770e45d0e0836396f980b26f22ed494
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.219
+  title: ""
+  date: 2026-12-08T09:32:03.905Z
+- commits:
     - subject: Update product-os/flowzone action to v23.4.71
       hash: 1914d88286ce9e91243ee95f392c4cd1634f8ff7
       body: ""
