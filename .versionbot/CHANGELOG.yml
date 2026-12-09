@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/prowlarr:3.1.0 Docker digest to 425932f
+      hash: 113906db4eafd8b32d90cfba4ff444d7e92111c4
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.222
+  title: ""
+  date: 2026-12-09T18:34:29.497Z
+- commits:
     - subject: Update balena-tailscale to v1.106.3
       hash: c213573c92ce6d5436b3b98e90e8f84867825d87
       body: ""
