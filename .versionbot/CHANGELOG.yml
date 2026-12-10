@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone action to v23.4.80
+      hash: 4175c51e13a46124977f5a666efd622113eace71
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.229
+  title: ""
+  date: 2026-12-10T17:35:06.150Z
+- commits:
     - subject: Update lscr.io/linuxserver/sabnzbd:5.1.3 Docker digest to b41d0e9
       hash: b9308cdb4e5e1fcd447a62a6b3dc4b1b9a406643
       body: ""
