@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update balena-tailscale to v1.106.4
+      hash: a4058ee9069c7eb479d68db2798ae446bd8d0b15
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.227
+  title: ""
+  date: 2026-12-10T11:33:46.066Z
+- commits:
     - subject: Update lscr.io/linuxserver/nzbhydra2:9.4.0 Docker digest to fdaac2f
       hash: 3e2be85f07be103a243303db93759f114d7491da
       body: ""
