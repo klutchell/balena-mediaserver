@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update balena-tailscale to v1.106.4-rev2
+      hash: b95c57545e9ea92ad8ef3a5c54125fbda369e5c4
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.237
+  title: ""
+  date: 2026-12-11T20:32:12.291Z
+- commits:
     - subject: Update balena-tailscale to v1.106.4-rev1
       hash: 217cb3f0b9c8a372e909d8f4f07f5bee8ba5502c
       body: ""
