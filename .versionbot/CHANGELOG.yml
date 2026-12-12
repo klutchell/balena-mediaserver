@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/duplicati:2.4.1 Docker digest to 4063a17
+      hash: b4e9380d30a7f6c8bfec2f2aabb43b76f369c747
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.248
+  title: ""
+  date: 2026-12-12T19:28:56.209Z
+- commits:
     - subject: Update product-os/flowzone action to v23.4.103
       hash: 644a4c9037cdbc9805a0f6239b72fd402977b960
       body: ""
