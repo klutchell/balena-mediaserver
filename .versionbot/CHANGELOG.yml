@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone action to v23.4.101
+      hash: 6fe9aa9f87e46fd173d2f932f519064f727420a7
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.244
+  title: ""
+  date: 2026-12-12T11:28:48.407Z
+- commits:
     - subject: Update product-os/flowzone action to v23.4.100
       hash: 62550d438892aad2e0787f10cbe38ccb05877476
       body: ""
