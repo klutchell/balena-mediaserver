@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/sonarr:4.0.20 Docker digest to b1741c1
+      hash: 03e6607aaf4ede53b9869568ebe7612dabeed370
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.246
+  title: ""
+  date: 2026-12-12T13:30:01.171Z
+- commits:
     - subject: Update product-os/flowzone action to v23.4.102
       hash: 3efe45856ce57425103117b746121b9bbe444a88
       body: ""
