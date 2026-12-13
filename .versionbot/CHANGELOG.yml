@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update hadolint pre-commit hook to v2.16.1
+      hash: 1c3d3435524f9949b76d6a0c8d8fd7abfd381fee
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.253
+  title: ""
+  date: 2026-12-13T05:31:38.322Z
+- commits:
     - subject: Update product-os/flowzone action to v23.4.107
       hash: ef01ceb02006da822ebea538ef51957f6cc831dc
       body: ""
