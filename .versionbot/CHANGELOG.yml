@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/sabnzbd Docker tag to v5.2.0
+      hash: f488dd38995273e42d5ab2a23c77276bfecc874e
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.257
+  title: ""
+  date: 2026-12-14T12:40:34.809Z
+- commits:
     - subject: Update balena-tailscale to v1.106.4-rev3
       hash: 9d8eea7a466701b694c5c000e13e12e956068a00
       body: ""
