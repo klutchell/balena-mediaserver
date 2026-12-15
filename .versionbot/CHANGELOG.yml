@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/plex:1.43.6 Docker digest to cccb24c
+      hash: 038721b1d4fd58eba82259e39278ea454a247ce7
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.259
+  title: ""
+  date: 2026-12-15T06:46:01.421Z
+- commits:
     - subject: Update lscr.io/linuxserver/sabnzbd:5.2.0 Docker digest to cdbf9cd
       hash: 0f8d32f99a7ebbe0e2e2ecfa64b795d620f4ea6f
       body: ""
