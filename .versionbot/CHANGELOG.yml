@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/nzbhydra2 Docker tag to v9.5.0
+      hash: c21634a5986df90c2ad4a3ad443feba47d6dc90b
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.261
+  title: ""
+  date: 2026-12-16T16:29:27.822Z
+- commits:
     - subject: Update lscr.io/linuxserver/prowlarr:3.1.0 Docker digest to 1aa1afd
       hash: 49fe4160984952b062c03c34b546fee4777e09b7
       body: ""
