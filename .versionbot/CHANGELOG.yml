@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update ghcr.io/marvinvr/docktail Docker tag to v1.9.3
+      hash: bc8305caf39d026bbc96a28500182287fd9c90a2
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.265
+  title: ""
+  date: 2026-12-17T04:28:39.289Z
+- commits:
     - subject: Update cloudflare/cloudflared Docker tag to v2026.12.1
       hash: fd245adb123f73e78ec10df8f90fb0f9661dc2a5
       body: ""
