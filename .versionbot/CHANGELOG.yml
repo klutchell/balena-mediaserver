@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update cloudflare/cloudflared Docker tag to v2026.12.2
+      hash: 85e025aec784b8fe2d132914152de2f9b032a688
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.267
+  title: ""
+  date: 2026-12-17T18:28:27.691Z
+- commits:
     - subject: Update lscr.io/linuxserver/sabnzbd:5.2.0 Docker digest to 21977cc
       hash: 23b73b443c49bf5d0379b0129e62997f0bc47556
       body: ""
