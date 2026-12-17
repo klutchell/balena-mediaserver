@@ -135,7 +135,7 @@ services:
   # https://docs.linuxserver.io/images/docker-nzbhydra
   nzbhydra:
     <<: *s6-service
-    image: lscr.io/linuxserver/nzbhydra2:9.5.0@sha256:1f5a5ea6ab71f31d12f6323b51fcb87949894ca09ad4b563e1f4edab9f081a9d
+    image: lscr.io/linuxserver/nzbhydra2:9.5.0@sha256:d52ce7b5706f9b18367508fe8b6f2f492107f6b0387b8f619eae14319330240f
     volumes:
       - nzbhydra:/config
       - downloads:/downloads
