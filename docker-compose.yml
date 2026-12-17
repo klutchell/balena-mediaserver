@@ -57,7 +57,7 @@ services:
 
   # https://github.com/marvinvr/docktail
   docktail:
-    image: ghcr.io/marvinvr/docktail:1.9.1@sha256:4fcc081afc5d579a7dbf65d1238b6fb3974fe852d73fcb84fbc620a8a2d29108
+    image: ghcr.io/marvinvr/docktail:1.9.3@sha256:4f940e1781c8c2d77e3d0b4ec7b8b0d2bccf3793fb0e4fecadac21d0906b86c3
     labels:
       io.balena.features.balena-socket: 1
     environment:
