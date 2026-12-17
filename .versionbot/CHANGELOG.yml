@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/nzbhydra2:9.5.0 Docker digest to d52ce7b
+      hash: 1cfa7aeaaab29574a63dcb946aaa818759410b3b
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.263
+  title: ""
+  date: 2026-12-17T02:29:42.876Z
+- commits:
     - subject: Update ghcr.io/marvinvr/docktail Docker tag to v1.9.1
       hash: f08db38229030f21aef01623b4735e5159f047b3
       body: ""
