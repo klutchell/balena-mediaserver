@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update cloudflare/cloudflared Docker tag to v2026.12.1
+      hash: fd245adb123f73e78ec10df8f90fb0f9661dc2a5
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.264
+  title: ""
+  date: 2026-12-17T03:27:31.579Z
+- commits:
     - subject: Update lscr.io/linuxserver/nzbhydra2:9.5.0 Docker digest to d52ce7b
       hash: 1cfa7aeaaab29574a63dcb946aaa818759410b3b
       body: ""
