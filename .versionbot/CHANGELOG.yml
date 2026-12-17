@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/sabnzbd:5.2.0 Docker digest to 21977cc
+      hash: 23b73b443c49bf5d0379b0129e62997f0bc47556
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.266
+  title: ""
+  date: 2026-12-17T06:35:29.558Z
+- commits:
     - subject: Update ghcr.io/marvinvr/docktail Docker tag to v1.9.3
       hash: bc8305caf39d026bbc96a28500182287fd9c90a2
       body: ""
