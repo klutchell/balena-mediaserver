@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update balena-tailscale to v1.106.5
+      hash: 67cab784d73a169980797a93e8d33b76f2e9bcc4
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.268
+  title: ""
+  date: 2026-12-18T02:30:45.180Z
+- commits:
     - subject: Update cloudflare/cloudflared Docker tag to v2026.12.2
       hash: 85e025aec784b8fe2d132914152de2f9b032a688
       body: ""
