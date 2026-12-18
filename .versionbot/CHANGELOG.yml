@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/tautulli:2.19.2 Docker digest to c8a8001
+      hash: 26eae62e28ee9e952cedb47053a6971b1c7f4ff6
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.269
+  title: ""
+  date: 2026-12-18T03:28:30.897Z
+- commits:
     - subject: Update balena-tailscale to v1.106.5
       hash: 67cab784d73a169980797a93e8d33b76f2e9bcc4
       body: ""
