@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update balena-tailscale to v1.106.5-rev3
+      hash: d31b682f97d1795b280209a385af2982e821c233
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.274
+  title: ""
+  date: 2026-12-19T07:28:08.065Z
+- commits:
     - subject: Update lscr.io/linuxserver/syncthing:2.2.0 Docker digest to f482920
       hash: 5b7074f04762f21bd7c88b3ef6590fb0d6f6d929
       body: ""
