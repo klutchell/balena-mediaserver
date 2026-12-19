@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/sonarr:4.0.20 Docker digest to cc6192b
+      hash: 868b6cb9496ed7661da55efe1f0beb6e5ab291c0
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.270
+  title: ""
+  date: 2026-12-19T03:28:34.582Z
+- commits:
     - subject: Update lscr.io/linuxserver/tautulli:2.19.2 Docker digest to c8a8001
       hash: 26eae62e28ee9e952cedb47053a6971b1c7f4ff6
       body: ""
