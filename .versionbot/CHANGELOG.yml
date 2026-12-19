@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/duplicati:2.4.1 Docker digest to ad0dc81
+      hash: 2e6d2ad1d89803f02fd63f9bc798289855419649
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.276
+  title: ""
+  date: 2026-12-19T10:26:35.340Z
+- commits:
     - subject: Update balena-tailscale to v1.106.5-rev4
       hash: 6370a5d8e2640b56f56a61e16a55274794093849
       body: ""
