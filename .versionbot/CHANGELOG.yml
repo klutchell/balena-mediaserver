@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update ghcr.io/hadolint/hadolint Docker tag to v2.17.0
+      hash: b28561f1bf2d63b885cef4a4fa38ab7e5d973eee
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.278
+  title: ""
+  date: 2026-12-20T06:34:44.272Z
+- commits:
     - subject: Update pre-commit hook renovatebot/pre-commit-hooks to v45.39.1
       hash: baa876e77943d1d16fbd1bf03ff8b0fa495cc701
       body: ""
