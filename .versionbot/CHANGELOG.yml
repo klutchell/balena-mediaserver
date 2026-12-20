@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone action to v23.4.108
+      hash: d0a0a56cb504998f0a866f3ed91d578896ee8613
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.279
+  title: ""
+  date: 2026-12-20T19:27:54.304Z
+- commits:
     - subject: Update ghcr.io/hadolint/hadolint Docker tag to v2.17.0
       hash: b28561f1bf2d63b885cef4a4fa38ab7e5d973eee
       body: ""
