@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone action to v23.4.109
+      hash: 43d9110dd906e2b792d176991c98f86ada1616d2
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.281
+  title: ""
+  date: 2026-12-20T21:28:10.122Z
+- commits:
     - subject: Update balena-tailscale to v1.106.5-rev5
       hash: f73eba367098b08225f2e071cea8ab45d60c0102
       body: ""
