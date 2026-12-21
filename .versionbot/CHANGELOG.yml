@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update balena-tailscale to v1.106.6
+      hash: 32ec17771a3a2e40c019af985c5667cf898c22c0
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.283
+  title: ""
+  date: 2026-12-21T06:44:27.913Z
+- commits:
     - subject: Update netdata/netdata Docker tag to v2.13.1
       hash: 30cb4ed86bd34b274ce8b51bd830e84c4f5c397e
       body: ""
