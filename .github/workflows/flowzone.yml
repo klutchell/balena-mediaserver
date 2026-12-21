@@ -10,7 +10,7 @@ on:
 jobs:
   flowzone:
     name: Flowzone
-    uses: product-os/flowzone/.github/workflows/flowzone.yml@c225ec1c82ba0b17147c3183e3bf095ea6b740aa # v23.4.112
+    uses: product-os/flowzone/.github/workflows/flowzone.yml@75892222db9f9ba6289af9743cfb0de1f2aa09d0 # v23.4.113
     secrets:
       GH_APP_PRIVATE_KEY: ${{ secrets.GH_APP_PRIVATE_KEY }}
       BALENA_API_KEY: ${{ secrets.BALENA_API_KEY }}
