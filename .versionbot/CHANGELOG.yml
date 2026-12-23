@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update balena-tailscale to v1.106.7-rev1
+      hash: 17bb6646c1b3824185cf20d6425bd5cf3ac7bef8
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.297
+  title: ""
+  date: 2026-12-23T21:27:28.878Z
+- commits:
     - subject: Update lscr.io/linuxserver/prowlarr Docker tag to v3.2.1
       hash: 823b5f4faf78eb854bf895816051bdc99696b743
       body: ""
