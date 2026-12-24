@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/nzbhydra2:9.6.0 Docker digest to d56e7f3
+      hash: cda73bc634c3ff82e116a7d912bfbcbee9fed348
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.301
+  title: ""
+  date: 2026-12-24T02:30:12.265Z
+- commits:
     - subject: Update lscr.io/linuxserver/radarr Docker tag to v7.1.2
       hash: d90be1dbafcc5d5000b9fea1ff11698bcdbf87b2
       body: ""
