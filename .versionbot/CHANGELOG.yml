@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/radarr Docker tag to v7.1.2
+      hash: d90be1dbafcc5d5000b9fea1ff11698bcdbf87b2
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.300
+  title: ""
+  date: 2026-12-24T00:44:08.990Z
+- commits:
     - subject: Update balena-tailscale to v1.106.7-rev3
       hash: 24ed2085c4bfb3195eb363b412405705945feb0d
       body: ""
