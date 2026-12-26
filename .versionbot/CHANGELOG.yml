@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/syncthing:2.2.0 Docker digest to 1c9a0bc
+      hash: 47627d0694b588d4a5e703c2bddb3d5963ece72c
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.305
+  title: ""
+  date: 2026-12-26T07:27:15.992Z
+- commits:
     - subject: Update lscr.io/linuxserver/sonarr:4.0.20 Docker digest to d6bac2b
       hash: 4b963b75d1ff654aa03ee33c094e0a2db1367758
       body: ""
