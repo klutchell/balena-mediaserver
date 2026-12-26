@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/sonarr:4.0.20 Docker digest to d6bac2b
+      hash: 4b963b75d1ff654aa03ee33c094e0a2db1367758
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.304
+  title: ""
+  date: 2026-12-26T03:29:02.600Z
+- commits:
     - subject: Update ghcr.io/marvinvr/docktail Docker tag to v1.9.4
       hash: 18285e57c0ecf318ae5647a39bcd680ceb7ccfd6
       body: ""
