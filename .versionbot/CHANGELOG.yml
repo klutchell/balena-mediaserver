@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update pre-commit hook hadolint/hadolint to v2.17.0
+      hash: d05b14213e8fcf973b8f9a2571c6a78318831a6c
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.307
+  title: ""
+  date: 2026-12-27T05:28:15.580Z
+- commits:
     - subject: Update lscr.io/linuxserver/duplicati:2.4.1 Docker digest to 3846db8
       hash: 1fbe33e7587f8a88f5e59c4ff7422d71e57e7a02
       body: ""
