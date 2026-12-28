@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/plex:1.43.6 Docker digest to 61b02a5
+      hash: 4c5e8bc2b12a7c5ea1f756e09f691a90c708b1a8
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.312
+  title: ""
+  date: 2026-12-28T20:28:34.726Z
+- commits:
     - subject: Update balena-tailscale to v1.106.7-rev4
       hash: 49438a2c42d423b6f5fb773d6245adfd25bf97f7
       body: ""
