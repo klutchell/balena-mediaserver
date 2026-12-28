@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update balena-tailscale to v1.106.7-rev4
+      hash: 49438a2c42d423b6f5fb773d6245adfd25bf97f7
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.311
+  title: ""
+  date: 2026-12-28T15:27:49.465Z
+- commits:
     - subject: Update lscr.io/linuxserver/radarr:7.1.2 Docker digest to 19c6270
       hash: 749e934cbccec25fb68c22a527d463e46f585b1d
       body: ""
