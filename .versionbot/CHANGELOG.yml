@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone action to v23.4.121
+      hash: f794056ecb70376963d3beba196dcfae01e96d46
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.313
+  title: ""
+  date: 2026-12-29T15:28:14.208Z
+- commits:
     - subject: Update lscr.io/linuxserver/plex:1.43.6 Docker digest to 61b02a5
       hash: 4c5e8bc2b12a7c5ea1f756e09f691a90c708b1a8
       body: ""
