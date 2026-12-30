@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/sabnzbd Docker tag to v5.2.1
+      hash: 9498dd8c1f4a4b611fe78bbc0bc77092df97cab9
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.319
+  title: ""
+  date: 2026-12-30T10:28:35.050Z
+- commits:
     - subject: Update product-os/flowzone action to v23.4.126
       hash: 873eb9aae4ea261da5bae0dfa8921db5f44e1aeb
       body: ""
