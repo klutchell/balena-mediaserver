@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/prowlarr:3.2.1 Docker digest to 1e7ebf8
+      hash: d73c418312779489aa177040fd6ae2de2a40af5d
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.320
+  title: ""
+  date: 2026-12-30T11:27:56.826Z
+- commits:
     - subject: Update lscr.io/linuxserver/sabnzbd Docker tag to v5.2.1
       hash: 9498dd8c1f4a4b611fe78bbc0bc77092df97cab9
       body: ""
