@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update ghcr.io/marvinvr/docktail Docker tag to v1.9.5
+      hash: b2f457d61106257b555246fbf831c4a22160053f
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.321
+  title: ""
+  date: 2026-12-30T12:32:57.700Z
+- commits:
     - subject: Update lscr.io/linuxserver/prowlarr:3.2.1 Docker digest to 1e7ebf8
       hash: d73c418312779489aa177040fd6ae2de2a40af5d
       body: ""
