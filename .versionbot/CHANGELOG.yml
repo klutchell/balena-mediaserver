@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone action to v23.4.127
+      hash: 9e20b3e7bba56379e7b7c6ec8dfa467157ba5d2f
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.323
+  title: ""
+  date: 2026-12-31T02:32:12.292Z
+- commits:
     - subject: Update lscr.io/linuxserver/nzbhydra2 Docker tag to v9.7.0
       hash: 7e14c18c29c5e314416231597149db53ae908822
       body: ""
