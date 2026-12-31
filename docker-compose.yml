@@ -241,7 +241,7 @@ services:
   # https://docs.linuxserver.io/images/docker-sabnzbd
   sabnzbd:
     <<: *s6-service
-    image: lscr.io/linuxserver/sabnzbd:5.2.1@sha256:4d4ed164011a0f0ba287604e01cd0fb17115060b0c29824c025bcdac0292a11c
+    image: lscr.io/linuxserver/sabnzbd:5.2.1@sha256:dfadf85afbfbc13e93454e6f281cfdfc0ede61f91430274c095d35905862466b
     volumes:
       - sabnzbd:/config
       - downloads:/downloads
