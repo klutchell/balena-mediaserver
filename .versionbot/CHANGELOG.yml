@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update netdata/netdata Docker tag to v2.13.2
+      hash: 061579be3028089c353efc4d93b96d56b6ac8937
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.328
+  title: ""
+  date: 2027-01-01T11:27:42.801Z
+- commits:
     - subject: Update lscr.io/linuxserver/tautulli:2.19.2 Docker digest to bbfb7b7
       hash: f7ec7e1a947661c6243fd173808df3d0bd68ba9e
       body: ""
