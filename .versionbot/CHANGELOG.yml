@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone action to v23.4.130
+      hash: 2d1ce15b7867cd8fecf4695de21a393bdc6fbb1d
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.329
+  title: ""
+  date: 2027-01-01T18:29:16.919Z
+- commits:
     - subject: Update netdata/netdata Docker tag to v2.13.2
       hash: 061579be3028089c353efc4d93b96d56b6ac8937
       body: ""
