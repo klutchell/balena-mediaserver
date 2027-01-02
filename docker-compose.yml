@@ -80,7 +80,7 @@ services:
   # https://docs.linuxserver.io/images/docker-duplicati
   duplicati:
     <<: *s6-service
-    image: lscr.io/linuxserver/duplicati:2.4.1@sha256:3846db878ab3452e1be2e0094fab217821e3ccaa85a86074d90db91a7b390847
+    image: lscr.io/linuxserver/duplicati:2.4.1@sha256:8011f8dda50ff484c749bd3376d9dc77727f591d9025092117c76123ad4120a3
     environment:
       <<: *s6-environment
       PUID: "0"
