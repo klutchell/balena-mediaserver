@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update lscr.io/linuxserver/duplicati:2.4.1 Docker digest to 8011f8d
+      hash: 9e08140ec50b7b8ee6b5ddee846b17290030e747
+      body: ""
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: klutchell-renovate[bot]
+      nested: []
+  version: 4.0.338
+  title: ""
+  date: 2027-01-02T11:26:33.044Z
+- commits:
     - subject: Update lscr.io/linuxserver/syncthing:2.2.0 Docker digest to 9096af4
       hash: 6ab099c6c9b3aa306bb851db5cb6b82a3b52bbe3
       body: ""
